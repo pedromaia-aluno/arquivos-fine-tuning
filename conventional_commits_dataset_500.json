@@ -1,0 +1,2002 @@
+[
+    {
+        "Human": "criei validador online de mensagens no padrão conventional commits",
+        "Assistant": "feat(validation): add Conventional Commits message linter"
+    },
+    {
+        "Human": "corrigi política de csp que bloqueava fontes externas confiáveis",
+        "Assistant": "fix(security): allow trusted font origins in Content-Security-Policy"
+    },
+    {
+        "Human": "corrigi status http retornado ao tentar criar recurso duplicado",
+        "Assistant": "fix(api): return 409 Conflict instead of 400 on duplicate resource"
+    },
+    {
+        "Human": "criei integração com git para fechar tarefa automaticamente via commit",
+        "Assistant": "feat(git): link commits to tasks and auto-close on merge"
+    },
+    {
+        "Human": "adicionei upload de foto de perfil do usuário",
+        "Assistant": "feat(profile): support user avatar upload"
+    },
+    {
+        "Human": "integrei elastic search para busca textual avançada",
+        "Assistant": "feat(search): integrate Elasticsearch for full-text search"
+    },
+    {
+        "Human": "otimizei carregamento inicial precarregando dados críticos",
+        "Assistant": "perf(ui): prefetch critical dashboard data on route hover"
+    },
+    {
+        "Human": "adicionei testes automatizados verificando formato de saída do modelo",
+        "Assistant": "test(eval): assert model outputs match Conventional Commits regex"
+    },
+    {
+        "Human": "adicionei documentação interativa redoc além do swagger",
+        "Assistant": "docs(api): add ReDoc API reference interface"
+    },
+    {
+        "Human": "arrumei validação que impedia nomes com apóstrofo ou hífen",
+        "Assistant": "fix(users): allow apostrophes and hyphens in user names"
+    },
+    {
+        "Human": "implementei busca de usuários por nome ou matrícula",
+        "Assistant": "feat(users): add user search by name or registration ID"
+    },
+    {
+        "Human": "criei atalhos de teclado para navegação rápida",
+        "Assistant": "feat(accessibility): add keyboard shortcuts for quick navigation"
+    },
+    {
+        "Human": "adicionei download de planilha modelo para importação",
+        "Assistant": "feat(import): provide downloadable template file for bulk imports"
+    },
+    {
+        "Human": "configurei rollback automático caso o healthcheck falhe no deploy",
+        "Assistant": "ci(deploy): trigger automatic rollback on failed healthcheck"
+    },
+    {
+        "Human": "implementei paginação padrão quando limit e page não são enviados",
+        "Assistant": "feat(api): apply default pagination parameters when omitted"
+    },
+    {
+        "Human": "adicionei análise de tamanho de bundle no build de produção",
+        "Assistant": "build: add bundle analyzer report generation"
+    },
+    {
+        "Human": "adicionei cadastro de disciplinas e horários no sistema acadêmico",
+        "Assistant": "feat(courses): add course and schedule registration"
+    },
+    {
+        "Human": "adicionei suporte a arrastar e soltar arquivos no upload",
+        "Assistant": "feat(upload): support drag-and-drop file uploads"
+    },
+    {
+        "Human": "implementei mascaramento de dados sensíveis nos logs",
+        "Assistant": "feat(security): mask PII and secrets in application logs"
+    },
+    {
+        "Human": "reverti atualização do driver do banco por bug de memória",
+        "Assistant": "revert(deps): downgrade database driver to stable version"
+    },
+    {
+        "Human": "adicionei sugestões de termos relacionados quando a busca volta vazia",
+        "Assistant": "feat(search): suggest related search terms on empty results"
+    },
+    {
+        "Human": "criei a página de edição de perfil",
+        "Assistant": "feat(profile): add profile editing page"
+    },
+    {
+        "Human": "padronizei o uso de aspas simples nos arquivos typescript",
+        "Assistant": "style(ts): enforce single quotes across TypeScript files"
+    },
+    {
+        "Human": "criei hook useLocalStorage sincronizado entre abas do navegador",
+        "Assistant": "feat(hooks): add cross-tab synchronized useLocalStorage hook"
+    },
+    {
+        "Human": "adicionei teste de regressão para o bug do carrinho vazio",
+        "Assistant": "test(cart): add regression test for empty cart edge case"
+    },
+    {
+        "Human": "consertei vulnerabilidade de sql injection na rota de filtro",
+        "Assistant": "fix(security): use parameterized queries in filter endpoint"
+    },
+    {
+        "Human": "atualizei a versão do projeto para 1.4.0",
+        "Assistant": "chore(release): bump version to 1.4.0"
+    },
+    {
+        "Human": "criei exportação do inventário atual para balanço",
+        "Assistant": "feat(inventory): add inventory snapshot export"
+    },
+    {
+        "Human": "adicionei seletor de intervalo de datas no filtro",
+        "Assistant": "feat(ui): add date range picker component to filters"
+    },
+    {
+        "Human": "adicionei exemplos de variáveis de ambiente no .env.example",
+        "Assistant": "docs(config): document required variables in .env.example"
+    },
+    {
+        "Human": "adicionei seção de perguntas frequentes no readme",
+        "Assistant": "docs(readme): add FAQ section for common setup issues"
+    },
+    {
+        "Human": "corrigi remoção de arquivos órfãos quando o registro era deletado",
+        "Assistant": "fix(storage): delete associated object from bucket on record removal"
+    },
+    {
+        "Human": "adicionei suporte a temas customizáveis por organização",
+        "Assistant": "feat(ui): support per-organization brand theme customization"
+    },
+    {
+        "Human": "consertei a validação de email que rejeitava domínios .edu.br",
+        "Assistant": "fix(validation): allow .edu.br domains in email regex"
+    },
+    {
+        "Human": "ajustei a configuração do webpack para produção",
+        "Assistant": "build(webpack): configure production build optimizations"
+    },
+    {
+        "Human": "atualizei versões dos linters e formatadores do projeto",
+        "Assistant": "chore(deps): upgrade ESLint, Prettier, and TypeScript packages"
+    },
+    {
+        "Human": "otimizei carregamento de fontes usando font-display swap",
+        "Assistant": "perf(ui): add font-display swap to prevent invisible text"
+    },
+    {
+        "Human": "implementei visualização semanal e mensal no calendário",
+        "Assistant": "feat(schedule): add weekly and monthly calendar views"
+    },
+    {
+        "Human": "adicionei quadro kanban com arrastar e soltar entre colunas",
+        "Assistant": "feat(tasks): implement drag-and-drop Kanban board"
+    },
+    {
+        "Human": "corrigi permissão que deixava moderador acessar configurações globais",
+        "Assistant": "fix(rbac): restrict global settings access from moderator role"
+    },
+    {
+        "Human": "simplifiquei os ifs aninhados na validação de pedidos",
+        "Assistant": "refactor(orders): simplify nested conditional logic in order validator"
+    },
+    {
+        "Human": "arrumei constraint unique que impedia recadastrar item excluído",
+        "Assistant": "fix(database): scope unique constraint to non-deleted records"
+    },
+    {
+        "Human": "documentei todos os endpoints da api usando swagger",
+        "Assistant": "docs(api): add OpenAPI/Swagger documentation for endpoints"
+    },
+    {
+        "Human": "corrigi falha onde tokens revogados ainda funcionavam por alguns segundos",
+        "Assistant": "fix(auth): immediately invalidate revoked tokens in blacklist"
+    },
+    {
+        "Human": "limpei código duplicado nos controladores da api",
+        "Assistant": "refactor(api): deduplicate shared controller validation logic"
+    },
+    {
+        "Human": "resolvi o bug do webhook de pagamento processar o mesmo evento duas vezes",
+        "Assistant": "fix(payment): enforce idempotency on payment webhook handler"
+    },
+    {
+        "Human": "adicionei constraint check para impedir preços negativos",
+        "Assistant": "feat(database): add check constraint preventing negative prices"
+    },
+    {
+        "Human": "adicionei fábricas de dados falsos com faker para os testes",
+        "Assistant": "test: add Faker data factories for test fixtures"
+    },
+    {
+        "Human": "otimizei o consumo de bateria reduzindo frequência de polling gps",
+        "Assistant": "perf(location): reduce GPS polling interval to save battery"
+    },
+    {
+        "Human": "adicionei consulta de frequência por semestre",
+        "Assistant": "feat(attendance): add semester attendance lookup"
+    },
+    {
+        "Human": "adicionei script de seed para popular o banco em desenvolvimento",
+        "Assistant": "chore(db): add database seed script for local development"
+    },
+    {
+        "Human": "corrigi quebras de linha muito longas para respeitar 80 colunas",
+        "Assistant": "style: wrap long lines to adhere to 80-character limit"
+    },
+    {
+        "Human": "corrigi script de rollback da última migration que falhava",
+        "Assistant": "fix(database): fix down migration script for orders table"
+    },
+    {
+        "Human": "criei testes unitários para máquina de estados do pedido",
+        "Assistant": "test(orders): add unit tests for order state machine transitions"
+    },
+    {
+        "Human": "corrigi vazamento de conexões abertas em transações que davam erro",
+        "Assistant": "fix(database): ensure database connections close on transaction rollback"
+    },
+    {
+        "Human": "otimizei agregação de dados anuais usando materialized view",
+        "Assistant": "perf(reports): use materialized view for annual report queries"
+    },
+    {
+        "Human": "substituí requisições fetch repetidas por uma instância configurada do axios",
+        "Assistant": "refactor(http): replace raw fetch calls with configured Axios client"
+    },
+    {
+        "Human": "refatorei botões para usar variantes padronizadas primary e ghost",
+        "Assistant": "refactor(ui): standardize button variants across application"
+    },
+    {
+        "Human": "adicionei opção de salvar cartão para compras futuras com tokenização",
+        "Assistant": "feat(payment): support tokenized card saving for repeat purchases"
+    },
+    {
+        "Human": "adicionei template padrão para abertura de pull requests",
+        "Assistant": "docs(github): add pull request template"
+    },
+    {
+        "Human": "criei componente reutilizável de modal de confirmação",
+        "Assistant": "feat(ui): add reusable confirmation modal component"
+    },
+    {
+        "Human": "corrigi o vazamento de memória no listener de scroll",
+        "Assistant": "fix(ui): remove scroll event listener on component unmount"
+    },
+    {
+        "Human": "arrumei sanitização de html pra evitar xss nos comentários",
+        "Assistant": "fix(security): sanitize HTML content in user comments"
+    },
+    {
+        "Human": "criei endpoint para upload múltiplo de documentos",
+        "Assistant": "feat(api): support batch document upload endpoint"
+    },
+    {
+        "Human": "corrigi parser de escopo quando o commit não possui parênteses",
+        "Assistant": "fix(release): parse commits without optional scope properly"
+    },
+    {
+        "Human": "otimizei consulta de contagem usando estimativa rápida no postgres",
+        "Assistant": "perf(database): speed up large table row count queries"
+    },
+    {
+        "Human": "removi polyfills antigos desnecessários para navegadores modernos",
+        "Assistant": "build: drop legacy browser polyfills to reduce bundle size"
+    },
+    {
+        "Human": "unifiquei os esquemas de validação usando zod",
+        "Assistant": "refactor(validation): consolidate request schemas using Zod"
+    },
+    {
+        "Human": "configurei o docker-compose com banco postgres e redis",
+        "Assistant": "build(docker): add docker-compose setup with PostgreSQL and Redis"
+    },
+    {
+        "Human": "criei o dockerfile para empacotar a aplicação",
+        "Assistant": "build(docker): add Dockerfile for production container build"
+    },
+    {
+        "Human": "refatorei templates de email para usar componentes reutilizáveis",
+        "Assistant": "refactor(notifications): migrate email templates to reusable components"
+    },
+    {
+        "Human": "corrigi vazamento de detalhes internos em erros de validação",
+        "Assistant": "fix(api): sanitize internal field names in validation error payloads"
+    },
+    {
+        "Human": "adicionei testes visuais de regressão para componentes base",
+        "Assistant": "test(ui): add visual regression snapshots for core components"
+    },
+    {
+        "Human": "adicionei botão de aplicar cupom de desconto no carrinho",
+        "Assistant": "feat(cart): add discount coupon support in cart"
+    },
+    {
+        "Human": "configurei prettier e eslint para rodarem juntos sem conflito",
+        "Assistant": "chore(lint): integrate Prettier with ESLint config"
+    },
+    {
+        "Human": "refatorei arquivos de tradução dividindo por módulo",
+        "Assistant": "refactor(i18n): split translation dictionaries by feature module"
+    },
+    {
+        "Human": "fiz sistema de reserva de laboratórios do campus",
+        "Assistant": "feat(booking): implement campus lab reservation system"
+    },
+    {
+        "Human": "adicionei exemplos de uso com curl na documentação da api",
+        "Assistant": "docs(api): add cURL examples for authentication and CRUD routes"
+    },
+    {
+        "Human": "corrigi teste flakey que dependia do horário atual do sistema",
+        "Assistant": "fix(tests): freeze system clock in time-sensitive unit tests"
+    },
+    {
+        "Human": "atualizei dependências de segurança com vulnerabilidades conhecidas",
+        "Assistant": "chore(deps): patch vulnerable transitive dependencies"
+    },
+    {
+        "Human": "configurei o lint-staged para formatar apenas arquivos modificados",
+        "Assistant": "chore(git): configure lint-staged to run on staged files only"
+    },
+    {
+        "Human": "criei relatório consolidado de faturamento mensal",
+        "Assistant": "feat(reports): add monthly revenue summary report"
+    },
+    {
+        "Human": "refatorei leitura de configurações para objeto imutável tipado",
+        "Assistant": "refactor(config): freeze and type application configuration object"
+    },
+    {
+        "Human": "adicionei quebra de linha no final dos arquivos",
+        "Assistant": "style: ensure trailing newline at end of files"
+    },
+    {
+        "Human": "adicionei limite de frequência para evitar spam de alertas",
+        "Assistant": "feat(notifications): add throttling to prevent alert flooding"
+    },
+    {
+        "Human": "arrumei o filtro de data que ignorava o último dia selecionado",
+        "Assistant": "fix(reports): include end date boundary in date range filter"
+    },
+    {
+        "Human": "adicionei alias de importação @/ no typescript e bundler",
+        "Assistant": "chore(config): configure @/ path alias in TypeScript and bundler"
+    },
+    {
+        "Human": "implementei refresh token na autenticação jwt",
+        "Assistant": "feat(auth): add JWT refresh token mechanism"
+    },
+    {
+        "Human": "adicionei notificação no discord quando o build da main quebra",
+        "Assistant": "ci(notifications): send Discord alert on main branch build failure"
+    },
+    {
+        "Human": "arrumei duplicação de itens ao mesclar carrinho anônimo com conta logada",
+        "Assistant": "fix(cart): deduplicate items when merging guest and user carts"
+    },
+    {
+        "Human": "resolvi problema no cache que servia dados antigos após atualização",
+        "Assistant": "fix(cache): invalidate cache entry on entity update"
+    },
+    {
+        "Human": "adicionei botão de marcar todas as notificações como lidas",
+        "Assistant": "feat(notifications): add mark-all-as-read action"
+    },
+    {
+        "Human": "reverti a atualização da biblioteca de gráficos por incompatibilidade",
+        "Assistant": "revert(deps): revert chart library upgrade due to breaking changes"
+    },
+    {
+        "Human": "corrigi validação de uuid inválido que retornava erro 500",
+        "Assistant": "fix(api): return 400 Bad Request for malformed UUID parameters"
+    },
+    {
+        "Human": "corrigi cálculo de parcelas sem juros no checkout",
+        "Assistant": "fix(payment): fix zero-interest installment rounding calculation"
+    },
+    {
+        "Human": "criei sistema de tags coloridas para organizar tarefas do projeto",
+        "Assistant": "feat(tasks): add color-coded tags for task organization"
+    },
+    {
+        "Human": "reorganizei as pastas dos componentes e tirei uns imports que ninguém usava",
+        "Assistant": "refactor(ui): reorganize component structure and remove unused imports"
+    },
+    {
+        "Human": "corrigi cálculo de horas estimadas vs horas trabalhadas",
+        "Assistant": "fix(tasks): fix logged hours aggregation on parent tasks"
+    },
+    {
+        "Human": "adicionei alias úteis no guia de onboarding do repositório",
+        "Assistant": "docs(git): add recommended Git aliases to onboarding guide"
+    },
+    {
+        "Human": "criei migration para adicionar coluna de status na tabela de pedidos",
+        "Assistant": "feat(database): add status column migration to orders table"
+    },
+    {
+        "Human": "implementei portal do egresso para acompanhamento de ex-alunos",
+        "Assistant": "feat(alumni): add alumni portal and career tracking module"
+    },
+    {
+        "Human": "adicionei rastreamento de entrega integrado na página do pedido",
+        "Assistant": "feat(orders): display live shipment tracking timeline"
+    },
+    {
+        "Human": "limpei a lógica de permissão separando regras em policies",
+        "Assistant": "refactor(rbac): extract authorization checks into policy classes"
+    },
+    {
+        "Human": "criei endpoint para validar autenticidade de certificados via código",
+        "Assistant": "feat(certificates): add public certificate verification endpoint"
+    },
+    {
+        "Human": "adicionei testes de contrato para garantir compatibilidade da api",
+        "Assistant": "test(api): add contract tests for public REST endpoints"
+    },
+    {
+        "Human": "corrigi encoding de arquivos binários ao exibir histórico de commits",
+        "Assistant": "fix(git): skip text diff rendering for binary files"
+    },
+    {
+        "Human": "corrigi reserva de estoque que não era liberada após boleto vencer",
+        "Assistant": "fix(inventory): release reserved stock when invoice expires"
+    },
+    {
+        "Human": "corrigi validação de tipo mime real no upload de arquivos",
+        "Assistant": "fix(security): verify file magic bytes instead of trusting extension"
+    },
+    {
+        "Human": "melhorei velocidade da verificação de permissões usando cache",
+        "Assistant": "perf(auth): cache resolved user permissions per request"
+    },
+    {
+        "Human": "melhorei a tipagem typescript removendo usos de any",
+        "Assistant": "refactor(types): replace explicit any types with strict interfaces"
+    },
+    {
+        "Human": "configurei o husky para rodar lint antes de cada commit",
+        "Assistant": "chore(git): configure Husky pre-commit hook for linting"
+    },
+    {
+        "Human": "adicionei memoização nos cálculos pesados do dashboard",
+        "Assistant": "perf(dashboard): memoize expensive chart data aggregations"
+    },
+    {
+        "Human": "fiz a paginação na tabela de pedidos",
+        "Assistant": "feat(orders): add pagination to orders table"
+    },
+    {
+        "Human": "fiz a rota pra listar todos os usuários paginados",
+        "Assistant": "feat(users): add paginated user listing endpoint"
+    },
+    {
+        "Human": "criei componente de badge para status coloridos",
+        "Assistant": "feat(ui): add semantic status badge component"
+    },
+    {
+        "Human": "implementei deep linking para abrir telas específicas pelo link",
+        "Assistant": "feat(navigation): add deep linking support for app routes"
+    },
+    {
+        "Human": "escrevi guia de boas práticas de git e commits do projeto",
+        "Assistant": "docs(git): add branch naming and commit convention guidelines"
+    },
+    {
+        "Human": "adicionei indicador de digitando em tempo real",
+        "Assistant": "feat(chat): add real-time typing indicator"
+    },
+    {
+        "Human": "corrigi avisos do eslint sobre ponto e vírgula e aspas",
+        "Assistant": "style(lint): fix ESLint semicolon and quote style warnings"
+    },
+    {
+        "Human": "corrigi falha no deploy quando havia migrações pendentes",
+        "Assistant": "fix(deploy): run database migrations automatically before app startup"
+    },
+    {
+        "Human": "atualizei .gitattributes para normalizar quebras de linha lf",
+        "Assistant": "chore(git): enforce LF line endings in .gitattributes"
+    },
+    {
+        "Human": "implementei visualização de diff lado a lado na revisão de código",
+        "Assistant": "feat(git): add side-by-side diff viewer for code reviews"
+    },
+    {
+        "Human": "criei painel administrativo para gerenciar feature flags",
+        "Assistant": "feat(admin): add admin UI to toggle feature flags at runtime"
+    },
+    {
+        "Human": "criei gráfico de usuários ativos diários e mensais",
+        "Assistant": "feat(analytics): add DAU and MAU metrics chart to admin dashboard"
+    },
+    {
+        "Human": "corrigi formatação de cnpj na emissão de nota fiscal",
+        "Assistant": "fix(billing): format CNPJ properly on generated invoices"
+    },
+    {
+        "Human": "adicionei suporte a requisições patch para atualização parcial",
+        "Assistant": "feat(api): support PATCH requests for partial resource updates"
+    },
+    {
+        "Human": "corrigi exposição de stack trace em respostas de erro de produção",
+        "Assistant": "fix(security): hide stack traces in production error responses"
+    },
+    {
+        "Human": "atualizei os exemplos de payload json na documentação da api",
+        "Assistant": "docs(api): update request and response payload examples"
+    },
+    {
+        "Human": "consertei a formatação de moeda que mostrava vírgula errada",
+        "Assistant": "fix(billing): fix currency decimal formatting for BRL"
+    },
+    {
+        "Human": "documentei como gerar chaves ssh e configurar assinatura de commits",
+        "Assistant": "docs(git): add SSH key setup and commit signing guide"
+    },
+    {
+        "Human": "criei templates de issues para bug report e feature request",
+        "Assistant": "docs(github): add issue templates for bugs and feature requests"
+    },
+    {
+        "Human": "corrigi cálculo de recorrência semanal em anos bissextos",
+        "Assistant": "fix(schedule): fix weekly recurrence calculation in leap years"
+    },
+    {
+        "Human": "organizei a ordem alfabética dos imports",
+        "Assistant": "style: sort import statements alphabetically"
+    },
+    {
+        "Human": "adicionei auditoria de alteração de cargo e permissões",
+        "Assistant": "feat(users): log role and permission changes in audit trail"
+    },
+    {
+        "Human": "criei sistema de notificações em tempo real com websocket",
+        "Assistant": "feat(notifications): add real-time notifications via WebSocket"
+    },
+    {
+        "Human": "criei script de reset completo do ambiente local de desenvolvimento",
+        "Assistant": "chore(scripts): add script to reset local database and cache"
+    },
+    {
+        "Human": "criei testes unitários para o serviço de autenticação",
+        "Assistant": "test(auth): add unit tests for authentication service"
+    },
+    {
+        "Human": "corrigi sobreposição visual de eventos simultâneos na grade",
+        "Assistant": "fix(schedule): render concurrent events side by side on grid"
+    },
+    {
+        "Human": "consertei o redirecionamento após logout que ia pra página 404",
+        "Assistant": "fix(router): redirect users to login page after logout"
+    },
+    {
+        "Human": "criei script para verificar links quebrados na documentação",
+        "Assistant": "ci(docs): add automated broken link checker for Markdown docs"
+    },
+    {
+        "Human": "arrumei bug no logout que não limpava os cookies httpOnly",
+        "Assistant": "fix(auth): clear httpOnly session cookies upon logout"
+    },
+    {
+        "Human": "resolvi erro de null pointer quando o endereço era opcional",
+        "Assistant": "fix(checkout): handle null optional address fields safely"
+    },
+    {
+        "Human": "dividi o componente gigante de checkout em subcomponentes menores",
+        "Assistant": "refactor(checkout): split monolithic checkout component into smaller modules"
+    },
+    {
+        "Human": "arrumei o bug na busca que diferenciava maiúsculas de minúsculas",
+        "Assistant": "fix(search): make search query case-insensitive"
+    },
+    {
+        "Human": "configurei o tsconfig para habilitar strict mode",
+        "Assistant": "build(ts): enable strict mode in tsconfig.json"
+    },
+    {
+        "Human": "implementei parada antecipada early stopping para evitar overfitting",
+        "Assistant": "feat(training): add early stopping callback based on validation loss"
+    },
+    {
+        "Human": "criei mocks para simular falhas na api externa de frete",
+        "Assistant": "test(shipping): add mock tests for external shipping API failures"
+    },
+    {
+        "Human": "fiz testes de carga para verificar o limite da api",
+        "Assistant": "test(perf): add load test scenarios for public endpoints"
+    },
+    {
+        "Human": "otimizei consulta geoespacial usando índice espacial",
+        "Assistant": "perf(database): optimize proximity search with spatial index"
+    },
+    {
+        "Human": "configurei scanner de vulnerabilidades trivy na pipeline",
+        "Assistant": "ci(security): add Trivy container vulnerability scan to CI"
+    },
+    {
+        "Human": "corrigi valor padrão da porta do servidor quando PORT não está definida",
+        "Assistant": "fix(config): default server port to 3000 when PORT is unset"
+    },
+    {
+        "Human": "adicionei testes de integração para as rotas de usuário",
+        "Assistant": "test(users): add integration tests for user endpoints"
+    },
+    {
+        "Human": "adicionei suporte a login com biometria webauthn",
+        "Assistant": "feat(auth): add WebAuthn biometric login support"
+    },
+    {
+        "Human": "adicionei preferências de notificação por email e push",
+        "Assistant": "feat(profile): add email and push notification preferences"
+    },
+    {
+        "Human": "implementei retry automático em falhas transitórias de conexão",
+        "Assistant": "feat(database): add exponential backoff retry on connection loss"
+    },
+    {
+        "Human": "fiz a função de recuperar senha por email",
+        "Assistant": "feat(auth): add password recovery via email"
+    },
+    {
+        "Human": "fiz exportação dos relatórios para csv e excel",
+        "Assistant": "feat(reports): support CSV and Excel report export"
+    },
+    {
+        "Human": "configurei ambiente de testes com banco em memória",
+        "Assistant": "test(setup): configure in-memory database for integration tests"
+    },
+    {
+        "Human": "corrigi bug ao matricular aluno em disciplina optativa",
+        "Assistant": "fix(enrollment): allow enrollment in elective courses without prerequisite error"
+    },
+    {
+        "Human": "resolvi falha na conexão com redis quando a senha tinha caracteres especiais",
+        "Assistant": "fix(cache): properly URL-encode Redis connection password"
+    },
+    {
+        "Human": "adicionei suporte a autenticação via chave ssh para operações git",
+        "Assistant": "feat(git): support SSH key authentication for repository operations"
+    },
+    {
+        "Human": "adicionei importação em massa de usuários via csv",
+        "Assistant": "feat(users): add bulk user import from CSV file"
+    },
+    {
+        "Human": "otimizei inferência usando quantização int8 na cpu",
+        "Assistant": "perf(inference): enable INT8 quantization for faster CPU inference"
+    },
+    {
+        "Human": "corrigi acentuação ignorada na indexação de documentos",
+        "Assistant": "fix(search): configure accent-insensitive analyzer in search index"
+    },
+    {
+        "Human": "atualizei as dependências do projeto para as versões mais recentes",
+        "Assistant": "chore(deps): update project dependencies to latest versions"
+    },
+    {
+        "Human": "desfiz alteração no parser de datas que quebrou formatos americanos",
+        "Assistant": "revert(utils): revert date parser format change"
+    },
+    {
+        "Human": "arrumei deadlock na atualização simultânea de estoque",
+        "Assistant": "fix(inventory): resolve database deadlock during concurrent stock updates"
+    },
+    {
+        "Human": "criei rota para o usuário encerrar todas as sessões ativas",
+        "Assistant": "feat(auth): add endpoint to revoke all active user sessions"
+    },
+    {
+        "Human": "escrevi o guia de contribuição para novos desenvolvedores",
+        "Assistant": "docs: add CONTRIBUTING.md guide for new contributors"
+    },
+    {
+        "Human": "documentei os scripts disponíveis no package.json",
+        "Assistant": "docs(readme): document available npm scripts"
+    },
+    {
+        "Human": "adicionei prefixo por ambiente nas chaves do redis",
+        "Assistant": "feat(cache): namespace Redis keys by deployment environment"
+    },
+    {
+        "Human": "adicionei arquivos temporários e .env no .gitignore",
+        "Assistant": "chore(git): ignore temporary files and .env in .gitignore"
+    },
+    {
+        "Human": "otimizei consumo de memória no processamento de planilhas grandes",
+        "Assistant": "perf(import): stream XLSX rows to reduce peak memory usage"
+    },
+    {
+        "Human": "adicionei lembrete automático 30 minutos antes do compromisso",
+        "Assistant": "feat(schedule): send automated reminder 30 minutes before event"
+    },
+    {
+        "Human": "corrigi teste quebrado após mudança na validação de senha",
+        "Assistant": "test(auth): update password validation test assertions"
+    },
+    {
+        "Human": "otimizei indexação incremental ao atualizar produtos",
+        "Assistant": "perf(search): index only changed fields on product update"
+    },
+    {
+        "Human": "adicionei filtro por status de pagamento na gestão de pedidos",
+        "Assistant": "feat(orders): add payment status filter to order management"
+    },
+    {
+        "Human": "otimizei carregamento da árvore de arquivos em repositórios grandes",
+        "Assistant": "perf(git): lazy-load directory tree nodes in large repositories"
+    },
+    {
+        "Human": "configurei relatório de cobertura em html no vitest",
+        "Assistant": "test(config): enable HTML coverage reporter in Vitest"
+    },
+    {
+        "Human": "formatei os arquivos com prettier",
+        "Assistant": "style: format codebase with Prettier"
+    },
+    {
+        "Human": "implementei mural de avisos com destaque para comunicados urgentes",
+        "Assistant": "feat(announcements): add campus notice board with urgent pinning"
+    },
+    {
+        "Human": "transformei helpers soltos em uma classe utilitária tipada",
+        "Assistant": "refactor(utils): group date formatting helpers into typed utility module"
+    },
+    {
+        "Human": "criei exportação de eventos no formato .ics para google agenda",
+        "Assistant": "feat(schedule): add .ics calendar export for events"
+    },
+    {
+        "Human": "reverti remoção de endpoint legado ainda usado pelo app mobile",
+        "Assistant": "revert(api): restore legacy v1 user endpoint for mobile compatibility"
+    },
+    {
+        "Human": "corrigi fechamento acidental do modal ao arrastar seleção de texto para fora",
+        "Assistant": "fix(ui): close modal only on mousedown outside rather than mouseup"
+    },
+    {
+        "Human": "implementei upload direto para s3 via url pré-assinada",
+        "Assistant": "feat(storage): support direct S3 uploads using presigned URLs"
+    },
+    {
+        "Human": "adicionei geração de comprovante em pdf",
+        "Assistant": "feat(reports): add PDF receipt generation"
+    },
+    {
+        "Human": "reverti mudança na pool de conexões que causou timeout sob carga",
+        "Assistant": "revert(database): revert connection pool size increase"
+    },
+    {
+        "Human": "adicionei modo escuro na interface",
+        "Assistant": "feat(ui): implement dark mode theme toggle"
+    },
+    {
+        "Human": "atualizei o readme explicando como rodar o projeto com docker",
+        "Assistant": "docs(readme): add instructions for running the project with Docker"
+    },
+    {
+        "Human": "corrigi falha silenciosa quando o servidor redis ficava indisponível",
+        "Assistant": "fix(cache): fall back to database gracefully when Redis is unreachable"
+    },
+    {
+        "Human": "refatorei adaptadores de gateway para interface única",
+        "Assistant": "refactor(payment): unify payment gateway adapters under common interface"
+    },
+    {
+        "Human": "criei diagrama de sequência do fluxo de pagamento",
+        "Assistant": "docs(architecture): add sequence diagram for payment processing flow"
+    },
+    {
+        "Human": "corrigi código de saída exit code 0 quando ocorria erro fatal",
+        "Assistant": "fix(cli): return non-zero exit code on command failure"
+    },
+    {
+        "Human": "corrigi histórico de status que mostrava eventos fora de ordem",
+        "Assistant": "fix(orders): sort order status history events chronologically"
+    },
+    {
+        "Human": "padronizei a indentação para 2 espaços",
+        "Assistant": "style: standardize indentation to 2 spaces"
+    },
+    {
+        "Human": "implementei script de avaliação comparando modelo base e ajustado",
+        "Assistant": "feat(eval): add evaluation script comparing base and fine-tuned models"
+    },
+    {
+        "Human": "adicionei validação prévia com relatório de erros antes de importar csv",
+        "Assistant": "feat(import): validate CSV rows and report errors before import"
+    },
+    {
+        "Human": "corrigi notificação enviada ao próprio autor do comentário",
+        "Assistant": "fix(notifications): avoid notifying author of their own comment"
+    },
+    {
+        "Human": "implementei importação em lote de registros via planilha xlsx",
+        "Assistant": "feat(import): add bulk record import from XLSX spreadsheets"
+    },
+    {
+        "Human": "criei componente de breadcrumb para facilitar navegação",
+        "Assistant": "feat(ui): add breadcrumb navigation component"
+    },
+    {
+        "Human": "arrumei parser de query string que falhava com arrays vazios",
+        "Assistant": "fix(api): handle empty array query parameters gracefully"
+    },
+    {
+        "Human": "adicionei cache de dependências no github actions para acelerar o ci",
+        "Assistant": "ci(github): cache node_modules in CI workflow"
+    },
+    {
+        "Human": "adicionei optimistic update ao curtir ou favoritar itens",
+        "Assistant": "feat(ui): implement optimistic UI updates for favorite toggles"
+    },
+    {
+        "Human": "integrei o pagamento via pix no checkout",
+        "Assistant": "feat(payment): integrate Pix payment method at checkout"
+    },
+    {
+        "Human": "reduzi o tempo da pipeline rodando testes unitários em paralelo",
+        "Assistant": "ci: parallelize unit test execution to speed up CI"
+    },
+    {
+        "Human": "corrigi problema no dark mode onde o texto ficava branco no fundo branco",
+        "Assistant": "fix(ui): fix text contrast in dark mode input fields"
+    },
+    {
+        "Human": "adicionei proteção contra ataques csrf nos formulários",
+        "Assistant": "feat(security): enable CSRF token validation on state-changing routes"
+    },
+    {
+        "Human": "implementei leitura de qr code pela câmera",
+        "Assistant": "feat(scanner): add camera QR code scanning feature"
+    },
+    {
+        "Human": "implementei rastreamento de eventos de conversão no analytics",
+        "Assistant": "feat(analytics): track checkout conversion funnel events"
+    },
+    {
+        "Human": "corrigi conflito de versões entre dependências transitivas",
+        "Assistant": "fix(deps): resolve peer dependency version conflict"
+    },
+    {
+        "Human": "arrumei cálculo de coeficiente de rendimento acumulado do aluno",
+        "Assistant": "fix(grades): fix cumulative GPA calculation formula"
+    },
+    {
+        "Human": "corrigi detecção de branch padrão quando o repo usa master em vez de main",
+        "Assistant": "fix(git): detect default branch dynamically instead of assuming main"
+    },
+    {
+        "Human": "implementei cálculo automático de impostos por estado",
+        "Assistant": "feat(billing): calculate state taxes automatically at checkout"
+    },
+    {
+        "Human": "configurei deploy automático para ambiente de staging",
+        "Assistant": "ci(deploy): add automated deployment workflow for staging"
+    },
+    {
+        "Human": "movi arquivos de exemplo para a pasta examples",
+        "Assistant": "chore: move sample configuration files to examples directory"
+    },
+    {
+        "Human": "corrigi bug onde o gráfico não renderizava quando todos os valores eram zero",
+        "Assistant": "fix(charts): render empty baseline when all series values are zero"
+    },
+    {
+        "Human": "corrigi reconexão automática do websocket após queda de internet",
+        "Assistant": "fix(chat): reconnect WebSocket automatically after network drop"
+    },
+    {
+        "Human": "implementei retry automático com backoff exponencial no cliente http",
+        "Assistant": "feat(http): add exponential backoff retry on transient 5xx errors"
+    },
+    {
+        "Human": "corrigi bug onde cupom expirado ainda aplicava desconto no backend",
+        "Assistant": "fix(cart): validate coupon expiration date on server side"
+    },
+    {
+        "Human": "adicionei verificação de força da senha no cadastro",
+        "Assistant": "feat(auth): enforce strong password policy on registration"
+    },
+    {
+        "Human": "documentei os hiperparâmetros rank e alpha usados no treinamento",
+        "Assistant": "docs(training): document LoRA rank and alpha hyperparameter choices"
+    },
+    {
+        "Human": "migrei o gerenciamento de estado global para zustand",
+        "Assistant": "refactor(state): migrate global state management to Zustand"
+    },
+    {
+        "Human": "corrigi serialização de datas em parâmetros de query",
+        "Assistant": "fix(http): serialize Date objects as ISO strings in query params"
+    },
+    {
+        "Human": "refatorei DTOs de criação e atualização de usuário",
+        "Assistant": "refactor(users): separate user creation and update DTOs"
+    },
+    {
+        "Human": "corrigi foco do teclado preso dentro do modal fechado",
+        "Assistant": "fix(accessibility): restore focus properly when modal closes"
+    },
+    {
+        "Human": "implementei checkout com cartão de crédito",
+        "Assistant": "feat(payment): add credit card payment processing"
+    },
+    {
+        "Human": "refatorei o serviço de storage para suportar s3 e armazenamento local",
+        "Assistant": "refactor(storage): abstract file storage for S3 and local backends"
+    },
+    {
+        "Human": "adicionei animação suave na abertura e fechamento do acordeão",
+        "Assistant": "feat(ui): add smooth transition animations to accordion component"
+    },
+    {
+        "Human": "refatorei cálculo de descontos progressivos para regras configuráveis",
+        "Assistant": "refactor(billing): make tiered discount rules data-driven"
+    },
+    {
+        "Human": "refatorei transações para usar decorator transacional",
+        "Assistant": "refactor(database): introduce transactional decorator for service methods"
+    },
+    {
+        "Human": "corrigi formatação do template de chat do qwen no modelfile",
+        "Assistant": "fix(ollama): fix Qwen chat template stop tokens in Modelfile"
+    },
+    {
+        "Human": "adicionei registro de métricas de treino no tensorboard",
+        "Assistant": "feat(training): log training and validation metrics to TensorBoard"
+    },
+    {
+        "Human": "implementei geração de histórico escolar em pdf",
+        "Assistant": "feat(academic): add academic transcript PDF generator"
+    },
+    {
+        "Human": "resolvi o erro de cors nas requisições vindas do frontend",
+        "Assistant": "fix(api): configure CORS headers for frontend origin"
+    },
+    {
+        "Human": "refatorei queries brutas sql para usar query builder tipado",
+        "Assistant": "refactor(database): migrate raw SQL queries to typed query builder"
+    },
+    {
+        "Human": "desfiz o commit que alterou o esquema do banco sem migração",
+        "Assistant": "revert(database): revert unmigrated schema changes"
+    },
+    {
+        "Human": "adicionei suporte a graphql além dos endpoints rest",
+        "Assistant": "feat(api): add GraphQL endpoint alongside REST API"
+    },
+    {
+        "Human": "corrigi crash no android ao abrir links externos sem navegador padrão",
+        "Assistant": "fix(mobile): handle missing browser intent safely on Android"
+    },
+    {
+        "Human": "adicionei soft delete na tabela de produtos",
+        "Assistant": "feat(database): implement soft delete support for products"
+    },
+    {
+        "Human": "corrigi tradução faltando na tela de confirmação de compra",
+        "Assistant": "fix(i18n): add missing translation keys on order confirmation page"
+    },
+    {
+        "Human": "configurei cache do docker buildx no github actions",
+        "Assistant": "ci(docker): enable Docker Buildx layer caching in GitHub Actions"
+    },
+    {
+        "Human": "criei o carrinho de compras persistente no localstorage",
+        "Assistant": "feat(cart): persist shopping cart in localStorage"
+    },
+    {
+        "Human": "implementei fallback para modelo base caso o adaptador lora falhe",
+        "Assistant": "feat(inference): fall back to base model if LoRA adapter fails to load"
+    },
+    {
+        "Human": "documentei o fluxo de autenticação jwt e refresh token",
+        "Assistant": "docs(auth): document JWT authentication and token refresh flow"
+    },
+    {
+        "Human": "corrigi renovação de assinatura que cobrava duas vezes no mesmo dia",
+        "Assistant": "fix(billing): prevent duplicate billing on subscription renewal"
+    },
+    {
+        "Human": "adicionei testes para fluxo de bloqueio por tentativas inválidas",
+        "Assistant": "test(auth): add tests for brute-force account lockout"
+    },
+    {
+        "Human": "adicionei ação em lote para aprovar ou rejeitar cadastros pendentes",
+        "Assistant": "feat(admin): add bulk approve and reject actions for pending users"
+    },
+    {
+        "Human": "reorganizei os testes e helpers compartilhados",
+        "Assistant": "refactor(tests): consolidate test fixtures and mock builders"
+    },
+    {
+        "Human": "criei o dashboard inicial com gráficos de vendas",
+        "Assistant": "feat(dashboard): add sales analytics charts to dashboard"
+    },
+    {
+        "Human": "corrigi embaralhamento determinístico com seed fixa no treino",
+        "Assistant": "fix(training): set deterministic random seed for reproducible splits"
+    },
+    {
+        "Human": "adicionei suporte a breaking changes marcados com exclamação no commit",
+        "Assistant": "feat(release): detect breaking changes from ! indicator in commits"
+    },
+    {
+        "Human": "corrigi variáveis de build não injetadas no bundle do frontend",
+        "Assistant": "fix(build): expose VITE_ prefixed environment variables during build"
+    },
+    {
+        "Human": "implementei lazy loading nas imagens da galeria",
+        "Assistant": "perf(ui): add lazy loading for gallery images"
+    },
+    {
+        "Human": "adicionei métricas do prometheus no servidor",
+        "Assistant": "feat(monitoring): expose Prometheus metrics endpoint"
+    },
+    {
+        "Human": "troquei callbacks antigos por async e await",
+        "Assistant": "refactor: migrate legacy callbacks to async/await syntax"
+    },
+    {
+        "Human": "corrigi erro de permissão ao tentar salvar arquivo na pasta temp",
+        "Assistant": "fix(fs): use OS temporary directory for transient file writes"
+    },
+    {
+        "Human": "implementei confirmação de leitura das mensagens",
+        "Assistant": "feat(chat): add message read receipts"
+    },
+    {
+        "Human": "implementei máscara automática para telefone e cep",
+        "Assistant": "feat(ui): add input masks for phone number and postal code"
+    },
+    {
+        "Human": "adicionei suporte a webhooks do stripe para assinaturas",
+        "Assistant": "feat(billing): handle Stripe subscription lifecycle webhooks"
+    },
+    {
+        "Human": "documentei o schema graphql com descrições em todos os tipos",
+        "Assistant": "docs(graphql): add descriptions to GraphQL schema types and fields"
+    },
+    {
+        "Human": "reduzi re-renderizações desnecessárias na lista virtualizada",
+        "Assistant": "perf(ui): virtualize long item lists to prevent unnecessary re-renders"
+    },
+    {
+        "Human": "corrigi bug onde dava pra adicionar quantidade negativa no carrinho",
+        "Assistant": "fix(cart): prevent negative item quantities in cart"
+    },
+    {
+        "Human": "criei alerta automático para reposição de itens críticos",
+        "Assistant": "feat(inventory): trigger restock alert when item reaches minimum threshold"
+    },
+    {
+        "Human": "corrigi bug que cortava fotos de perfil retangulares errado",
+        "Assistant": "fix(profile): center-crop rectangular avatar images properly"
+    },
+    {
+        "Human": "adicionei cache com redis na listagem de produtos",
+        "Assistant": "feat(cache): implement Redis caching for product catalog"
+    },
+    {
+        "Human": "arrumei o bug da tela de login que quebrava quando a senha ia vazia",
+        "Assistant": "fix(auth): handle empty password validation without crashing"
+    },
+    {
+        "Human": "criei endpoint para gerar changelog automático a partir dos commits",
+        "Assistant": "feat(release): generate release notes from Conventional Commits"
+    },
+    {
+        "Human": "melhorei mensagens de ajuda com exemplos de uso",
+        "Assistant": "docs(cli): add usage examples to --help output"
+    },
+    {
+        "Human": "criei exportação dos dados pessoais do usuário conforme lgpd",
+        "Assistant": "feat(privacy): add personal data export endpoint for LGPD compliance"
+    },
+    {
+        "Human": "adicionei botão de copiar código para a área de transferência",
+        "Assistant": "feat(ui): add copy-to-clipboard button for code snippets"
+    },
+    {
+        "Human": "corrigi validação de colunas obrigatórias na importação de dados",
+        "Assistant": "fix(import): validate required spreadsheet headers before processing"
+    },
+    {
+        "Human": "criei skeleton loading para os cards enquanto os dados carregam",
+        "Assistant": "feat(ui): add skeleton loading placeholders for content cards"
+    },
+    {
+        "Human": "adicionei arquivo CODEOWNERS para revisão automática de prs",
+        "Assistant": "chore(github): add CODEOWNERS file for automatic PR reviewers"
+    },
+    {
+        "Human": "implementei salvamento automático de rascunhos",
+        "Assistant": "feat(editor): add automatic draft saving"
+    },
+    {
+        "Human": "renomeei variáveis e funções pra ficarem mais claras",
+        "Assistant": "refactor: rename ambiguous variables and functions for clarity"
+    },
+    {
+        "Human": "adicionei histórico de logins recentes nas configurações da conta",
+        "Assistant": "feat(profile): display recent login activity in account settings"
+    },
+    {
+        "Human": "adicionei exportação do adaptador lora fundido para formato gguf",
+        "Assistant": "feat(export): add script to merge LoRA weights and export GGUF"
+    },
+    {
+        "Human": "adicionei cache em memória para configurações que raramente mudam",
+        "Assistant": "perf(cache): cache static configuration values in memory"
+    },
+    {
+        "Human": "limitei o tamanho máximo do payload json para evitar abuso",
+        "Assistant": "fix(security): enforce maximum JSON body size limit"
+    },
+    {
+        "Human": "corrigi o erro de chave estrangeira ao deletar usuário com pedidos",
+        "Assistant": "fix(database): handle cascade deletion for user orders"
+    },
+    {
+        "Human": "corrigi busca por email quando havia espaços nas pontas",
+        "Assistant": "fix(users): trim whitespace from email input before lookup"
+    },
+    {
+        "Human": "simplifiquei o hook de paginação para aceitar parâmetros genéricos",
+        "Assistant": "refactor(hooks): generalize pagination hook for reuse across tables"
+    },
+    {
+        "Human": "adicionei suporte a boleto registrado com código de barras",
+        "Assistant": "feat(payment): add bank slip payment generation"
+    },
+    {
+        "Human": "adicionei indicador de força de conexão em tempo real",
+        "Assistant": "feat(ui): display network connection status indicator"
+    },
+    {
+        "Human": "troquei leitura síncrona de arquivo por streams",
+        "Assistant": "perf(io): replace synchronous file reads with Node.js streams"
+    },
+    {
+        "Human": "adicionei verificação de cobertura mínima de 80% no ci",
+        "Assistant": "ci(test): enforce 80% minimum test coverage threshold"
+    },
+    {
+        "Human": "implementei notificações push usando firebase cloud messaging",
+        "Assistant": "feat(push): integrate Firebase Cloud Messaging for push notifications"
+    },
+    {
+        "Human": "removi pacotes não utilizados do package.json",
+        "Assistant": "chore(deps): remove unused dependencies from package.json"
+    },
+    {
+        "Human": "criei endpoint para listar logs de acesso do sistema",
+        "Assistant": "feat(audit): add endpoint to query system access logs"
+    },
+    {
+        "Human": "adicionei botão de favoritar itens na vitrine",
+        "Assistant": "feat(wishlist): allow users to favorite catalog items"
+    },
+    {
+        "Human": "arrumei o teclado virtual que cobria o botão de enviar no ios",
+        "Assistant": "fix(mobile): adjust keyboard avoiding view offset on iOS"
+    },
+    {
+        "Human": "corrigi sugestão de tipo de commit quando a descrição começa com verbo no passado",
+        "Assistant": "fix(validation): enforce imperative mood in commit subject"
+    },
+    {
+        "Human": "adicionei exportação dos eventos de auditoria em json",
+        "Assistant": "feat(audit): support JSON export for audit trail logs"
+    },
+    {
+        "Human": "implementei arquivamento automático de tarefas concluídas há 30 dias",
+        "Assistant": "feat(tasks): auto-archive tasks completed over 30 days ago"
+    },
+    {
+        "Human": "adicionei destaque nos termos encontrados nos resultados",
+        "Assistant": "feat(search): highlight matched keywords in search results"
+    },
+    {
+        "Human": "corrigi bug onde o filtro de status não resetava ao limpar busca",
+        "Assistant": "fix(ui): reset status filter when clearing search bar"
+    },
+    {
+        "Human": "adicionei barra de progresso durante processamento de arquivos",
+        "Assistant": "feat(cli): add progress bar for batch file processing"
+    },
+    {
+        "Human": "adicionei barra de pesquisa com autocomplete",
+        "Assistant": "feat(search): implement search bar with autocomplete"
+    },
+    {
+        "Human": "configurei o editorconfig para padronizar o time",
+        "Assistant": "chore: add .editorconfig for consistent editor settings"
+    },
+    {
+        "Human": "implementei invalidação em lote por padrão de chave",
+        "Assistant": "feat(cache): support pattern-based batch cache invalidation"
+    },
+    {
+        "Human": "melhorei a query do banco que tava demorando muito pra carregar o histórico",
+        "Assistant": "perf(database): optimize query execution time for history lookup"
+    },
+    {
+        "Human": "corrigi envio de mensagens vazias contendo apenas espaços",
+        "Assistant": "fix(chat): prevent sending whitespace-only messages"
+    },
+    {
+        "Human": "consertei a paginação que repetia itens da página anterior",
+        "Assistant": "fix(api): fix offset calculation in paginated queries"
+    },
+    {
+        "Human": "refatorei estilos inline para classes utilitárias padronizadas",
+        "Assistant": "refactor(ui): replace inline styles with standardized utility classes"
+    },
+    {
+        "Human": "corrigi variável secreta não carregada no ambiente de homologação",
+        "Assistant": "fix(ci): pass missing staging secret to deployment job"
+    },
+    {
+        "Human": "adicionei atributos aria nos botões apenas com ícone",
+        "Assistant": "fix(accessibility): add missing ARIA labels to icon-only buttons"
+    },
+    {
+        "Human": "adicionei agendamento automático de envio de relatórios por email",
+        "Assistant": "feat(reports): add scheduled email delivery for reports"
+    },
+    {
+        "Human": "implementei histórico das últimas 5 buscas do usuário",
+        "Assistant": "feat(search): store recent user search queries"
+    },
+    {
+        "Human": "aumentei a cobertura de testes do módulo de pagamentos",
+        "Assistant": "test(payment): add edge case tests for payment processing"
+    },
+    {
+        "Human": "padronizei as respostas de erro da api no formato rfc 7807",
+        "Assistant": "refactor(api): standardize error responses across endpoints"
+    },
+    {
+        "Human": "corrigi quebra de página no meio das tabelas ao gerar pdf",
+        "Assistant": "fix(reports): prevent table row splits across PDF pages"
+    },
+    {
+        "Human": "adicionei geração de thumbnail automática ao subir imagens",
+        "Assistant": "feat(storage): generate image thumbnails automatically on upload"
+    },
+    {
+        "Human": "adicionei métricas de hit e miss do cache",
+        "Assistant": "feat(cache): track cache hit and miss ratio metrics"
+    },
+    {
+        "Human": "mudei a cor do botão principal para seguir a nova identidade visual",
+        "Assistant": "style(ui): update primary button color to match brand guidelines"
+    },
+    {
+        "Human": "adicionei suporte a arquivo de configuração global no home",
+        "Assistant": "feat(cli): load user configuration from ~/.config directory"
+    },
+    {
+        "Human": "adicionei suporte a envio de anexos e imagens na conversa",
+        "Assistant": "feat(chat): support image and file attachments in messages"
+    },
+    {
+        "Human": "resolvi erro ao importar lista de alunos com nomes compostos",
+        "Assistant": "fix(students): fix name parser for multi-word student names"
+    },
+    {
+        "Human": "corrigi limite máximo de tokens gerados que cortava commits longos",
+        "Assistant": "fix(inference): increase max_new_tokens limit for commit generation"
+    },
+    {
+        "Human": "refatorei validadores de entrada para retornar todos os erros de uma vez",
+        "Assistant": "refactor(api): return all validation errors in single response"
+    },
+    {
+        "Human": "consertei o fuso horário das datas salvas no banco de dados",
+        "Assistant": "fix(database): store timestamps consistently in UTC"
+    },
+    {
+        "Human": "resolvi o crash quando o usuário enviava arquivo sem extensão",
+        "Assistant": "fix(upload): handle files without extension gracefully"
+    },
+    {
+        "Human": "corrigi caminhos quebrados nos scripts em ambientes linux e mac",
+        "Assistant": "fix(scripts): use cross-platform paths in build scripts"
+    },
+    {
+        "Human": "corrigi problema de profundidade excessiva em queries graphql",
+        "Assistant": "fix(security): enforce maximum query depth limit in GraphQL"
+    },
+    {
+        "Human": "criei fluxo de estorno parcial e total de pedidos",
+        "Assistant": "feat(payment): implement full and partial order refund workflow"
+    },
+    {
+        "Human": "criei painel para professores lançarem notas",
+        "Assistant": "feat(grades): add grade submission panel for teachers"
+    },
+    {
+        "Human": "refatorei chamadas de api para usar react query com cache automático",
+        "Assistant": "refactor(data): migrate data fetching hooks to TanStack Query"
+    },
+    {
+        "Human": "documentei todas as feature flags disponíveis no sistema",
+        "Assistant": "docs(config): document available feature flags and defaults"
+    },
+    {
+        "Human": "otimizei a compressão das imagens enviadas no upload",
+        "Assistant": "perf(upload): compress uploaded images using WebP format"
+    },
+    {
+        "Human": "criei middleware de verificação de permissões de admin",
+        "Assistant": "feat(rbac): add admin role authorization middleware"
+    },
+    {
+        "Human": "implementei debounce no campo de busca pra evitar requisições a cada letra",
+        "Assistant": "perf(search): add debounce to search input requests"
+    },
+    {
+        "Human": "fiz testes end-to-end do fluxo completo de checkout",
+        "Assistant": "test(e2e): add end-to-end tests for checkout flow"
+    },
+    {
+        "Human": "desfiz otimização de cache que servia carrinho de outro usuário",
+        "Assistant": "revert(cache): revert shared response cache on cart endpoint"
+    },
+    {
+        "Human": "implementei dataloaders para evitar queries repetidas no graphql",
+        "Assistant": "perf(graphql): add DataLoader batching to eliminate N+1 queries"
+    },
+    {
+        "Human": "implementei filtro por categoria na busca de produtos",
+        "Assistant": "feat(search): add category filter to product search"
+    },
+    {
+        "Human": "adicionei endpoint rest para servir o modelo ajustado em produção",
+        "Assistant": "feat(api): expose fine-tuned model inference via REST endpoint"
+    },
+    {
+        "Human": "criei testes para validar permissões de acesso de admin e aluno",
+        "Assistant": "test(rbac): add authorization tests for admin and student roles"
+    },
+    {
+        "Human": "corrigi falha na assinatura hmac dos webhooks enviados",
+        "Assistant": "fix(webhooks): fix HMAC-SHA256 payload signature calculation"
+    },
+    {
+        "Human": "criei a tela de login com email e senha",
+        "Assistant": "feat(auth): add login screen with email and password"
+    },
+    {
+        "Human": "adicionei script de limpeza de cache e build no package.json",
+        "Assistant": "chore(scripts): add clean script to remove build artifacts"
+    },
+    {
+        "Human": "adicionei salvamento automático de checkpoints a cada 100 passos",
+        "Assistant": "feat(training): save model checkpoints every 100 steps"
+    },
+    {
+        "Human": "arrumei bug onde dois alunos conseguiam reservar a mesma sala no mesmo horário",
+        "Assistant": "fix(booking): prevent overlapping lab reservations"
+    },
+    {
+        "Human": "voltei atrás na mudança de layout do cabeçalho",
+        "Assistant": "revert(ui): revert header layout redesign"
+    },
+    {
+        "Human": "corrigi estado inconsistente quando duas requisições competiam",
+        "Assistant": "fix(data): cancel stale in-flight requests using AbortController"
+    },
+    {
+        "Human": "removi código morto e funções obsoletas do módulo de pagamento",
+        "Assistant": "refactor(payment): remove dead code and deprecated helpers"
+    },
+    {
+        "Human": "corrigi contagem duplicada de visualizações ao atualizar a página",
+        "Assistant": "fix(analytics): deduplicate page view events within same session"
+    },
+    {
+        "Human": "adicionei indicador visual de campos obrigatórios nos formulários",
+        "Assistant": "feat(ui): add required field indicators to form labels"
+    },
+    {
+        "Human": "adicionei busca no histórico de mensagens de commit",
+        "Assistant": "feat(git): add search filter for commit history messages"
+    },
+    {
+        "Human": "ajustei a formatação do css e ordem das propriedades",
+        "Assistant": "style(css): format stylesheets and group CSS properties"
+    },
+    {
+        "Human": "corrigi validação de sessão expirada em abas inativas",
+        "Assistant": "fix(auth): validate session expiration when tab regains focus"
+    },
+    {
+        "Human": "arrumei o cálculo do total do carrinho quando aplicava cupom",
+        "Assistant": "fix(cart): recalculate cart total accurately after applying coupon"
+    },
+    {
+        "Human": "arrumei permissões de usuário não-root dentro do container docker",
+        "Assistant": "fix(docker): run container process as non-root user"
+    },
+    {
+        "Human": "extraí a lógica de autenticação para um service separado",
+        "Assistant": "refactor(auth): extract authentication logic into dedicated service"
+    },
+    {
+        "Human": "configurei logs estruturados em json para facilitar busca",
+        "Assistant": "feat(logging): output structured JSON logs in production"
+    },
+    {
+        "Human": "adicionei histórico de movimentações de entrada e saída",
+        "Assistant": "feat(inventory): add stock movement audit log"
+    },
+    {
+        "Human": "adicionei login com conta do google",
+        "Assistant": "feat(auth): implement Google OAuth login"
+    },
+    {
+        "Human": "atualizei imagem base do docker para alpine mais leve e segura",
+        "Assistant": "build(docker): switch base image to lightweight Alpine Linux"
+    },
+    {
+        "Human": "resolvi falha no cálculo de frete para ceps do norte e nordeste",
+        "Assistant": "fix(shipping): fix postal code range validation for northern regions"
+    },
+    {
+        "Human": "corrigi sobreposição do rodapé em páginas com pouco conteúdo",
+        "Assistant": "fix(ui): stick footer to bottom on short content pages"
+    },
+    {
+        "Human": "adicionei verificação automática de vulnerabilidades npm audit no ci",
+        "Assistant": "ci(security): run dependency vulnerability audit in CI pipeline"
+    },
+    {
+        "Human": "consertei o botão de salvar que enviava o formulário duas vezes",
+        "Assistant": "fix(ui): prevent duplicate form submission on double click"
+    },
+    {
+        "Human": "implementei filtro por responsável e prazo nas tarefas",
+        "Assistant": "feat(tasks): filter tasks by assignee and due date"
+    },
+    {
+        "Human": "documentei códigos de recusa do provedor de pagamento",
+        "Assistant": "docs(payment): document payment gateway decline reason codes"
+    },
+    {
+        "Human": "corrigi travamento do worker quando recebia payload malformado",
+        "Assistant": "fix(queue): catch JSON parse errors in background job consumer"
+    },
+    {
+        "Human": "otimizei tree-shaking removendo importação inteira do lodash",
+        "Assistant": "perf(build): replace full lodash import with individual functions"
+    },
+    {
+        "Human": "corrigi erro ao parsear user-agent vazio nas requisições de bots",
+        "Assistant": "fix(analytics): handle empty User-Agent header gracefully"
+    },
+    {
+        "Human": "arrumei o alinhamento do modal em telas pequenas",
+        "Assistant": "fix(ui): fix modal alignment on mobile viewports"
+    },
+    {
+        "Human": "adicionei verificação de branch protegida no hook de pre-push",
+        "Assistant": "chore(git): prevent direct pushes to main in pre-push hook"
+    },
+    {
+        "Human": "criei o endpoint de cadastro de usuários",
+        "Assistant": "feat(users): add user registration endpoint"
+    },
+    {
+        "Human": "criei cadastro de projetos de extensão e pesquisa do campus",
+        "Assistant": "feat(projects): add campus research and extension project registration"
+    },
+    {
+        "Human": "habilitei compressão gzip nas respostas da api",
+        "Assistant": "perf(api): enable Gzip compression on HTTP responses"
+    },
+    {
+        "Human": "atualizei o .nvmrc para fixar a versão do node do time",
+        "Assistant": "chore: pin Node.js version in .nvmrc"
+    },
+    {
+        "Human": "adicionei header x-request-id para rastrear requisições nos logs",
+        "Assistant": "feat(api): attach X-Request-ID header for request tracing"
+    },
+    {
+        "Human": "ajustei ttl padrão das consultas de catálogo para 15 minutos",
+        "Assistant": "chore(cache): set default catalog cache TTL to 15 minutes"
+    },
+    {
+        "Human": "adicionei suporte a login mágico via link enviado no email",
+        "Assistant": "feat(auth): implement passwordless magic link authentication"
+    },
+    {
+        "Human": "adicionei cabeçalhos de segurança helmet na aplicação express",
+        "Assistant": "feat(security): add Helmet security headers to Express app"
+    },
+    {
+        "Human": "adicionei suporte a leitura de arquivos jsonl além de json padrão",
+        "Assistant": "feat(data): support loading datasets in JSONL format"
+    },
+    {
+        "Human": "adicionei webhook de saída para integrar com sistemas externos",
+        "Assistant": "feat(webhooks): add outgoing webhook delivery with retry logic"
+    },
+    {
+        "Human": "adicionei comentários com menção @usuario nas tarefas",
+        "Assistant": "feat(tasks): support @mentions in task comments"
+    },
+    {
+        "Human": "corrigi paginação ao filtrar usuários inativos",
+        "Assistant": "fix(users): fix total count when filtering inactive users"
+    },
+    {
+        "Human": "criei exportação do cronograma do projeto em formato gantt",
+        "Assistant": "feat(tasks): add Gantt timeline export for project schedule"
+    },
+    {
+        "Human": "adicionei badge de status do build e cobertura no readme",
+        "Assistant": "docs(readme): add CI build and test coverage badges"
+    },
+    {
+        "Human": "arrumei bug na leitura de variáveis de ambiente no windows",
+        "Assistant": "fix(config): normalize environment variable line endings on Windows"
+    },
+    {
+        "Human": "resolvi o erro de divisão por zero quando não havia avaliações",
+        "Assistant": "fix(reviews): prevent division by zero when review count is zero"
+    },
+    {
+        "Human": "implementei suporte a múltiplos idiomas pt e en",
+        "Assistant": "feat(i18n): add Portuguese and English localization support"
+    },
+    {
+        "Human": "criei comando cli para gerar estrutura inicial de projetos",
+        "Assistant": "feat(cli): add project scaffolding command"
+    },
+    {
+        "Human": "implementei geração de etiqueta de envio em pdf",
+        "Assistant": "feat(shipping): generate printable shipping labels in PDF"
+    },
+    {
+        "Human": "adicionei build automático para arquiteturas arm64 e amd64",
+        "Assistant": "ci(docker): build multi-arch Docker images for amd64 and arm64"
+    },
+    {
+        "Human": "arrumei o link quebrado no email de redefinição de senha",
+        "Assistant": "fix(notifications): fix password reset URL generation in email template"
+    },
+    {
+        "Human": "adicionei testes para cancelamento e reativação de assinatura",
+        "Assistant": "test(billing): add tests for subscription cancellation and reactivation"
+    },
+    {
+        "Human": "atualizei guia de troubleshooting com erros comuns de docker",
+        "Assistant": "docs(troubleshooting): add solutions for common Docker networking issues"
+    },
+    {
+        "Human": "criei opção pro usuário desativar a própria conta",
+        "Assistant": "feat(users): allow users to deactivate their own account"
+    },
+    {
+        "Human": "adicionei autenticação biométrica com digital e face id",
+        "Assistant": "feat(auth): add biometric authentication support"
+    },
+    {
+        "Human": "adicionei índice composto para acelerar relatórios mensais",
+        "Assistant": "perf(database): add composite index for monthly report queries"
+    },
+    {
+        "Human": "corrigi orientação de tela travada em modo retrato nos tablets",
+        "Assistant": "fix(mobile): allow landscape orientation on tablet devices"
+    },
+    {
+        "Human": "corrigi regex do commitlint que rejeitava escopos com hífen",
+        "Assistant": "fix(git): allow hyphens in commit scope regex"
+    },
+    {
+        "Human": "corrigi erros de digitação na documentação de instalação",
+        "Assistant": "docs(readme): fix typos in local setup instructions"
+    },
+    {
+        "Human": "corrigi erro de out of memory reduzindo o batch size e usando gradient accumulation",
+        "Assistant": "fix(training): prevent OOM using gradient accumulation"
+    },
+    {
+        "Human": "adicionei filtro por semestre e turno na grade curricular",
+        "Assistant": "feat(curriculum): filter course grid by semester and shift"
+    },
+    {
+        "Human": "documentei fluxo de rebase interativo antes de abrir pr",
+        "Assistant": "docs(git): document interactive rebase workflow before PR submission"
+    },
+    {
+        "Human": "otimizei o loop de processamento de relatórios em lote",
+        "Assistant": "perf(reports): optimize batch processing loop for large datasets"
+    },
+    {
+        "Human": "corrigi o loop infinito no useeffect da tela de perfil",
+        "Assistant": "fix(profile): fix infinite re-render loop in profile hook"
+    },
+    {
+        "Human": "adicionei suporte a hot module replacement no servidor de dev",
+        "Assistant": "build(dev): enable Hot Module Replacement in development server"
+    },
+    {
+        "Human": "consertei a ordem de exibição das mensagens no chat",
+        "Assistant": "fix(chat): sort messages chronologically by creation timestamp"
+    },
+    {
+        "Human": "implementei visualização em grade e em lista para o catálogo",
+        "Assistant": "feat(ui): add grid and list view switcher for catalog"
+    },
+    {
+        "Human": "criei opção de cancelar pedido antes do envio",
+        "Assistant": "feat(orders): allow customers to cancel unshipped orders"
+    },
+    {
+        "Human": "implementei rotação automática de chaves de assinatura jwt",
+        "Assistant": "feat(security): add automatic JWT signing key rotation"
+    },
+    {
+        "Human": "adicionei healthcheck no docker-compose para aguardar o banco subir",
+        "Assistant": "build(docker): add database healthcheck dependency in docker-compose"
+    },
+    {
+        "Human": "corrigi envio duplicado de alertas quando o worker reiniciava",
+        "Assistant": "fix(notifications): prevent duplicate alert dispatch on worker restart"
+    },
+    {
+        "Human": "corrigi ordem de carregamento dos arquivos css no build",
+        "Assistant": "fix(build): preserve CSS import order in production bundle"
+    },
+    {
+        "Human": "adicionei suporte a múltiplos arquivos .env por ambiente",
+        "Assistant": "feat(config): load environment-specific .env files"
+    },
+    {
+        "Human": "adicionei expiração automática de links temporários de download",
+        "Assistant": "feat(security): enforce expiration on signed download URLs"
+    },
+    {
+        "Human": "adicionei exportação da lista de chamada em pdf para professores",
+        "Assistant": "feat(attendance): export printable class attendance sheet in PDF"
+    },
+    {
+        "Human": "extraí constantes mágicas para um arquivo de configuração",
+        "Assistant": "refactor(config): extract magic numbers and strings into constants file"
+    },
+    {
+        "Human": "implementei histórico de auditoria das alterações",
+        "Assistant": "feat(audit): add audit log tracking for entity changes"
+    },
+    {
+        "Human": "atualizei o changelog com as novidades da versão 2.0",
+        "Assistant": "docs(changelog): update CHANGELOG for v2.0 release"
+    },
+    {
+        "Human": "adicionei campo de biografia e links sociais no perfil",
+        "Assistant": "feat(profile): add bio and social links fields to user profile"
+    },
+    {
+        "Human": "adicionei testes unitários para as funções utilitárias de data",
+        "Assistant": "test(utils): add unit tests for date formatting helpers"
+    },
+    {
+        "Human": "adicionei subtarefas com barra de progresso automática",
+        "Assistant": "feat(tasks): add subtasks with automatic completion progress bar"
+    },
+    {
+        "Human": "criei webhook pra receber confirmação de pagamento",
+        "Assistant": "feat(payment): add webhook handler for payment confirmation"
+    },
+    {
+        "Human": "resolvi o problema de queries n+1 na listagem de usuários e perfis",
+        "Assistant": "perf(api): eliminate N+1 queries when fetching users with profiles"
+    },
+    {
+        "Human": "adicionei validação de cpf e cnpj no formulário",
+        "Assistant": "feat(validation): add CPF and CNPJ validation rules"
+    },
+    {
+        "Human": "implementei bloqueio otimista para evitar venda sem saldo",
+        "Assistant": "fix(inventory): use optimistic locking to prevent overselling"
+    },
+    {
+        "Human": "adicionei ordenação por relevância e menor preço",
+        "Assistant": "feat(search): add relevance and price sorting options"
+    },
+    {
+        "Human": "adicionei testes automatizados para o componente de modal",
+        "Assistant": "test(ui): add component tests for confirmation modal"
+    },
+    {
+        "Human": "corrigi z-index do tooltip que ficava atrás do cabeçalho fixo",
+        "Assistant": "fix(ui): raise tooltip z-index above sticky header"
+    },
+    {
+        "Human": "converti componentes de classe antigos para componentes funcionais",
+        "Assistant": "refactor(ui): convert legacy class components to functional components"
+    },
+    {
+        "Human": "corrigi conflito de horário na alocação de salas de aula",
+        "Assistant": "fix(schedule): detect and prevent classroom scheduling conflicts"
+    },
+    {
+        "Human": "melhorei responsividade dos gráficos em telas de celular",
+        "Assistant": "fix(ui): make dashboard charts responsive on small screens"
+    },
+    {
+        "Human": "adicionei testes simulando timeout do gateway de cartão",
+        "Assistant": "test(payment): add timeout resilience tests for card gateway"
+    },
+    {
+        "Human": "criei tutorial passo a passo de como configurar o ambiente na uepa",
+        "Assistant": "docs(setup): add step-by-step campus lab environment guide"
+    },
+    {
+        "Human": "corrigi rolagem horizontal indesejada em dispositivos móveis",
+        "Assistant": "fix(ui): eliminate horizontal overflow on mobile screens"
+    },
+    {
+        "Human": "adicionei suporte a ordenação asc e desc nos parâmetros de query",
+        "Assistant": "feat(api): support ascending and descending sort query parameters"
+    },
+    {
+        "Human": "criei componente de autocomplete assíncrono com busca na api",
+        "Assistant": "feat(ui): add async autocomplete select component"
+    },
+    {
+        "Human": "melhorei o tempo de inicialização da aplicação",
+        "Assistant": "perf(startup): defer non-critical module initialization"
+    },
+    {
+        "Human": "configurei source maps ocultos para depuração em produção",
+        "Assistant": "build: generate hidden source maps for production error tracking"
+    },
+    {
+        "Human": "adicionei script de pré-processamento e limpeza do dataset json",
+        "Assistant": "feat(data): add dataset preprocessing and deduplication script"
+    },
+    {
+        "Human": "corrigi erro de timeout ao gerar relatórios muito grandes",
+        "Assistant": "fix(reports): stream large report generation to avoid request timeout"
+    },
+    {
+        "Human": "corrigi contraste dos badges no modo claro",
+        "Assistant": "fix(ui): improve badge text contrast in light theme"
+    },
+    {
+        "Human": "aumentei o tempo de expiração do link de convite para 48 horas",
+        "Assistant": "feat(invites): extend invitation link expiration to 48 hours"
+    },
+    {
+        "Human": "fiz integração com api dos correios pra calcular frete",
+        "Assistant": "feat(shipping): integrate postal service API for shipping calculation"
+    },
+    {
+        "Human": "otimizei listagem de pedidos recentes com paginação por cursor",
+        "Assistant": "perf(orders): implement cursor-based pagination for recent orders"
+    },
+    {
+        "Human": "criei componente de tabela com ordenação nas colunas",
+        "Assistant": "feat(ui): add sortable column headers to data table"
+    },
+    {
+        "Human": "adicionei índice parcial para registros ativos",
+        "Assistant": "perf(database): add partial index for active records"
+    },
+    {
+        "Human": "documentei as funções principais com docstrings e jsdoc",
+        "Assistant": "docs: add JSDoc comments to core service functions"
+    },
+    {
+        "Human": "corrigi filtro de timezone nos gráficos diários",
+        "Assistant": "fix(reports): apply user timezone offset to daily report buckets"
+    },
+    {
+        "Human": "reestruturei as rotas do backend por domínio",
+        "Assistant": "refactor(router): organize API routes by business domain"
+    },
+    {
+        "Human": "otimizei o dockerfile usando multi-stage build",
+        "Assistant": "build(docker): optimize image size with multi-stage build"
+    },
+    {
+        "Human": "desfiz a última alteração no login que quebrou a produção",
+        "Assistant": "revert: undo login authentication change causing production errors"
+    },
+    {
+        "Human": "corrigi o cálculo da média final quando faltava nota da terceira avaliação",
+        "Assistant": "fix(grades): treat missing exam scores properly in average calculation"
+    },
+    {
+        "Human": "adicionei etapa de lint e build na pipeline de ci",
+        "Assistant": "ci: add linting and build verification steps to CI pipeline"
+    },
+    {
+        "Human": "criei comando para gerar relatório de inadimplência",
+        "Assistant": "feat(billing): add overdue invoices report generator"
+    },
+    {
+        "Human": "corrigi arredondamento de centavos no split de pagamentos",
+        "Assistant": "fix(payment): fix cent rounding in payment split calculation"
+    },
+    {
+        "Human": "adicionei página customizada de erro 404 e 500",
+        "Assistant": "feat(ui): add custom 404 and 500 error pages"
+    },
+    {
+        "Human": "corrigi ordem dos cards ao mover tarefa para o topo da coluna",
+        "Assistant": "fix(tasks): recalculate card position index when moving to top"
+    },
+    {
+        "Human": "configurei dependabot para atualizar pacotes semanalmente",
+        "Assistant": "chore(github): configure Dependabot for weekly dependency updates"
+    },
+    {
+        "Human": "corrigi o erro 500 quando o token jwt expirava",
+        "Assistant": "fix(auth): return 401 instead of 500 on expired JWT token"
+    },
+    {
+        "Human": "implementei fila de dead-letter para tarefas que falharam 3 vezes",
+        "Assistant": "feat(queue): route failed jobs to dead-letter queue after 3 retries"
+    },
+    {
+        "Human": "otimizei o bundle do frontend reduzindo o tamanho final em 40%",
+        "Assistant": "perf(build): reduce frontend bundle size via code splitting"
+    },
+    {
+        "Human": "implementei impersonação de usuário para suporte técnico com auditoria",
+        "Assistant": "feat(admin): add audited user impersonation for support staff"
+    },
+    {
+        "Human": "configurei ambiente de preview automático para cada pull request",
+        "Assistant": "ci(deploy): deploy ephemeral preview environments for pull requests"
+    },
+    {
+        "Human": "removi espaços em branco sobrando no final das linhas",
+        "Assistant": "style: remove trailing whitespace across source files"
+    },
+    {
+        "Human": "corrigi divergência de saldo após cancelamento de pedido",
+        "Assistant": "fix(inventory): restore stock balance accurately on order cancellation"
+    },
+    {
+        "Human": "adicionei índices nas colunas mais buscadas da tabela de pedidos",
+        "Assistant": "perf(database): add indexes on frequently queried order columns"
+    },
+    {
+        "Human": "corrigi formatação de links em notificações push no android",
+        "Assistant": "fix(notifications): fix deep link URL formatting in Android push"
+    },
+    {
+        "Human": "fiz o menu lateral responsivo pra celular",
+        "Assistant": "feat(ui): add responsive mobile sidebar navigation"
+    },
+    {
+        "Human": "criei sistema de avaliação com estrelas e comentários",
+        "Assistant": "feat(reviews): add star rating and comment system"
+    },
+    {
+        "Human": "corrigi ordem de execução dos scripts de seed",
+        "Assistant": "fix(database): fix foreign key dependency order in seed scripts"
+    },
+    {
+        "Human": "centralizei o tratamento de erros em um middleware global",
+        "Assistant": "refactor(api): centralize exception handling in global middleware"
+    },
+    {
+        "Human": "adicionei suporte a modo offline sincronizando dados ao reconectar",
+        "Assistant": "feat(offline): add offline storage with automatic sync on reconnect"
+    },
+    {
+        "Human": "criei workflow do github actions para rodar testes a cada pull request",
+        "Assistant": "ci(github): add GitHub Actions workflow to run tests on PRs"
+    },
+    {
+        "Human": "otimizei rotação de logs antigos para economizar espaço em disco",
+        "Assistant": "chore(logging): configure log rotation and compression policy"
+    },
+    {
+        "Human": "implementei atalho ctrl+k para abrir paleta de comandos",
+        "Assistant": "feat(ui): add Ctrl+K command palette for quick actions"
+    },
+    {
+        "Human": "adicionei suporte a filtro por tags múltiplas",
+        "Assistant": "feat(filter): support filtering items by multiple tags"
+    },
+    {
+        "Human": "refatorei guarda de rotas protegidas para suportar múltiplas roles",
+        "Assistant": "refactor(auth): support multiple roles in route guard"
+    },
+    {
+        "Human": "implementei período de teste grátis de 14 dias para novos planos",
+        "Assistant": "feat(billing): add 14-day free trial support for new subscriptions"
+    },
+    {
+        "Human": "apliquei formatação pep8 nos arquivos python com black",
+        "Assistant": "style: format Python modules with Black"
+    },
+    {
+        "Human": "corrigi vazamento de dados entre conjuntos de treino e validação",
+        "Assistant": "fix(data): ensure strict split between train and validation sets"
+    },
+    {
+        "Human": "criei rota na api pra listar os alunos matriculados",
+        "Assistant": "feat(students): add endpoint to list enrolled students"
+    },
+    {
+        "Human": "reverti a ativação do cache que estava causando dados inconsistentes",
+        "Assistant": "revert(cache): revert Redis caching layer on user profile"
+    },
+    {
+        "Human": "corrigi comandos desatualizados no readme de instalação rápida",
+        "Assistant": "docs(readme): update quickstart installation commands"
+    },
+    {
+        "Human": "corrigi falha ao fazer upload de imagens maiores que 2mb",
+        "Assistant": "fix(upload): increase max file size limit for image uploads"
+    },
+    {
+        "Human": "implementei carregamento do modelo quantizado em 4 bits com qlora",
+        "Assistant": "feat(training): add 4-bit QLoRA model loading configuration"
+    },
+    {
+        "Human": "criei versionamento v1 nas rotas da api rest",
+        "Assistant": "feat(api): add /v1 prefix versioning to REST endpoints"
+    },
+    {
+        "Human": "adicionei confirmação interativa antes de apagar dados",
+        "Assistant": "feat(cli): prompt for confirmation before destructive operations"
+    },
+    {
+        "Human": "adicionei notificações toast de sucesso e erro",
+        "Assistant": "feat(ui): implement toast notifications for user feedback"
+    },
+    {
+        "Human": "corrigi nomes de arquivos com espaços e acentos na url",
+        "Assistant": "fix(storage): sanitize filenames before generating storage keys"
+    },
+    {
+        "Human": "adicionei diagramas de arquitetura na pasta docs",
+        "Assistant": "docs(architecture): add system architecture diagrams"
+    },
+    {
+        "Human": "tirei os console.log que esqueci espalhados pelo código",
+        "Assistant": "chore: remove leftover console.log debug statements"
+    },
+    {
+        "Human": "configurei o commitlint para validar mensagens de commit",
+        "Assistant": "chore(git): add commitlint configuration for Conventional Commits"
+    },
+    {
+        "Human": "corrigi formatação de datas no padrão brasileiro dd/mm/aaaa",
+        "Assistant": "fix(i18n): format dates according to pt-BR locale"
+    },
+    {
+        "Human": "migrei o bundler do projeto de webpack para vite",
+        "Assistant": "build(vite): migrate project bundler from Webpack to Vite"
+    },
+    {
+        "Human": "criei pré-visualização de markdown em tempo real",
+        "Assistant": "feat(editor): add live Markdown preview pane"
+    },
+    {
+        "Human": "implementei bloqueio temporário após 5 tentativas erradas de senha",
+        "Assistant": "feat(auth): lock account temporarily after five failed login attempts"
+    },
+    {
+        "Human": "adicionei flag --verbose no script de linha de comando",
+        "Assistant": "feat(cli): add verbose output flag"
+    },
+    {
+        "Human": "resolvi o problema do usuário ser deslogado ao atualizar a página",
+        "Assistant": "fix(auth): persist session state across page reloads"
+    },
+    {
+        "Human": "limpei arquivos de log antigos da pasta raiz",
+        "Assistant": "chore: remove obsolete log files from root directory"
+    },
+    {
+        "Human": "corrigi erro ao buscar caracteres especiais como parênteses e barras",
+        "Assistant": "fix(search): escape special characters in search query parser"
+    },
+    {
+        "Human": "adicionei regra de lint proibindo imports relativos profundos",
+        "Assistant": "chore(lint): disallow deep relative parent imports"
+    },
+    {
+        "Human": "refatorei a conexão com o banco para usar pool de conexões",
+        "Assistant": "refactor(database): refactor database client to use connection pooling"
+    }
+]

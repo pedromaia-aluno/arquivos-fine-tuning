@@ -1,0 +1,12 @@
+# 1. Origem dos pesos mesclados
+FROM src/Qwen-LoRA-Convertido.gguf
+
+# 2. Parâmetros ajustados para saída rígida e padronizada
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER num_ctx 2048
+
+# 3. Tokens de parada
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
